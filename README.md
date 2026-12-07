@@ -1,13 +1,8 @@
 **ДЗ №2. Командный MVP и данные: «БезБарьера»**
-
-Ссылка на работающий продукт: https://bezbarera-speech-tra-aexz.bolt.host  
-
-Ссылка на панель метрик: https://bezbarera-speech-tra-aexz.bolt.host/#metrics 
-
-Участник: Панкратова Дарья Борисовна                                                                                          
-
-История версий: Zip-файл проекта https://disk.360.yandex.ru/d/YCh7122giQeXjw, кроме файла .env
-
+Ссылка на работающий продукт: https://bezbarera-speech-tra-aexz.bolt.host 
+Ссылка на панель метрик: https://bezbarera-speech-tra-aexz.bolt.host/#metrics
+Участник: Панкратова Дарья Борисовна 
+История версий: Весь исходный код и история коммитов доступны в данном репозитории.
 
 
 1\. Работающий основной сценарий и понятный интерфейс (3 балла)
